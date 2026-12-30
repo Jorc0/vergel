@@ -1,97 +1,34 @@
 {
-  "version": "0.1.3",
-  "fecha": "2026-12-30",
+  "version": "0.1.4",
+  "fecha": "2026-12-31",
   "notas": {
     "es": [
-      "Encargos completos: los vecinos piden flores, macetas y cosas de los oficios a la vez, con plazos de una semana a varios meses.",
-      "Cada parte de un encargo completo se puede ir apartando, y vuelve a la despensa si al final no lo entregas.",
-      "Suena una melodía cuando a una planta, o a toda la sala, no le queda nada por hacer.",
-      "Toca un insecto y se aparta volando. En las plantas pequeñas, la mariquita se queda en el borde de la maceta.",
-      "El inventario es una sola lista que se desliza, con buscador, secciones y dibujos más grandes.",
-      "La herramienta que llevas en la mano se ve siempre por delante de los paneles.",
-      "Hay un carrito en Comprar: echa plantas, semillas y muebles, y págalo todo de una vez.",
-      "Teclas para colocar muebles (R gira, F voltea, C cambia el color) y para cuidar las plantas. Pulsa ? para verlas todas.",
-      "Seis conjuntos de cursores dibujados para el juego. En Ajustes, Cursor, elige uno entero o mézclalos a tu gusto.",
-      "La barra lateral se esconde y asoma al pasar el cursor por la lengüeta del borde. En Ajustes, Vista, puedes dejarla fija.",
-      "Los árboles en flor tienen luz y sombra, y el camino del parque llega bien a la puerta."
+      "Novedades con dibujos: Cada versión cuenta lo importante y dónde encontrarlo. Aquí abajo están todas, desde la primera.",
+      "El carrito, en tu idioma: Ya sale traducido en los siete idiomas."
     ],
     "ca": [
-      "Encàrrecs complets: els veïns demanen flors, testos i coses dels oficis alhora, amb terminis d’una setmana a uns quants mesos.",
-      "Cada part d’un encàrrec complet es pot anar apartant, i torna al rebost si al final no el lliures.",
-      "Sona una melodia quan a una planta, o a tota la sala, no li queda res per fer.",
-      "Toca un insecte i s’aparta volant. A les plantes petites, la marieta es queda a la vora del test.",
-      "L’inventari és una sola llista que es desplaça, amb cercador, seccions i dibuixos més grans.",
-      "L’eina que portes a la mà es veu sempre per davant dels panells.",
-      "Hi ha un carretó a Comprar: posa-hi plantes, llavors i mobles, i paga-ho tot d’un cop.",
-      "Tecles per col·locar mobles (R gira, F capgira, C canvia el color) i per cuidar les plantes. Prem ? per veure-les totes.",
-      "Sis conjunts de cursors dibuixats per al joc. A Configuració, Cursor, tria’n un de sencer o barreja’ls al teu gust.",
-      "La barra lateral s’amaga i treu el cap en passar el cursor per la llengüeta de la vora. A Configuració, Vista, la pots deixar fixa.",
-      "Els arbres en flor tenen llum i ombra, i el camí del parc arriba bé a la porta."
+      "Novetats amb dibuixos: Cada versió explica el més important i on trobar-ho. Aquí sota hi són totes, des de la primera.",
+      "El carretó, en la teva llengua: Ja surt traduït en les set llengües."
     ],
     "en": [
-      "Full commissions: neighbours ask for flowers, potted plants and crafts all at once, with deadlines from a week to several months.",
-      "You can set aside each part of a full commission as you go, and it returns to the pantry if you don’t deliver in the end.",
-      "A little tune plays when a plant, or the whole room, has nothing left to do.",
-      "Tap an insect and it flies aside. On small plants, the ladybird stays on the rim of the pot.",
-      "The inventory is now a single scrolling list, with search, sections and bigger pictures.",
-      "The tool in your hand always shows in front of the panels.",
-      "There’s now a cart when you shop: add plants, seeds and furniture, then pay for everything at once.",
-      "Keys for placing furniture (R rotates, F flips, C changes the colour) and for caring for plants. Press ? to see them all.",
-      "Six cursor sets drawn for the game. In Settings, under Cursor, pick a whole set or mix them as you like.",
-      "The side bar hides away and slides out when you point at the tab on the edge. You can keep it fixed in Settings, under Display.",
-      "Trees in blossom have light and shade, and the park path now leads properly to the door."
+      "News with pictures: Each version tells you what matters and where to find it. They’re all below, right back to the first.",
+      "The cart, in your language: It’s now translated into all seven languages."
     ],
     "pt-BR": [
-      "Encomendas completas: os vizinhos pedem flores, vasos e coisas dos ofícios de uma vez, com prazos de uma semana a vários meses.",
-      "Dá para ir separando cada parte de uma encomenda completa, e ela volta para a despensa se no fim você não entregar.",
-      "Toca uma melodia quando uma planta, ou a sala inteira, não tem mais nada por fazer.",
-      "Toque num inseto e ele se afasta voando. Nas plantas pequenas, a joaninha fica na borda do vaso.",
-      "O inventário é uma só lista que desliza, com busca, seções e desenhos maiores.",
-      "A ferramenta que você leva na mão aparece sempre na frente dos painéis.",
-      "Agora há um carrinho nas compras: coloque plantas, sementes e móveis e pague tudo de uma vez.",
-      "Teclas para colocar móveis (R gira, F inverte, C muda a cor) e para cuidar das plantas. Aperte ? para ver todas.",
-      "Seis conjuntos de cursores desenhados para o jogo. Em Ajustes, Cursor, escolha um inteiro ou misture como quiser.",
-      "A barra lateral se esconde e aparece quando você passa o cursor pela aba da borda. Nos ajustes de visualização, dá para deixá-la fixa.",
-      "As árvores em flor têm luz e sombra, e o caminho do parque chega direito à porta."
+      "Novidades com desenhos: Cada versão conta o que importa e onde encontrar. Aqui embaixo estão todas, desde a primeira.",
+      "O carrinho, no seu idioma: Agora aparece traduzido nos sete idiomas."
     ],
     "fr": [
-      "Commandes complètes : les voisins demandent à la fois des fleurs, des plantes en pot et des créations artisanales, avec des délais d’une semaine à plusieurs mois.",
-      "Chaque partie d’une commande complète peut être mise de côté, et retourne au garde-manger si tu ne la livres pas.",
-      "Une mélodie retentit quand une plante, ou toute la salle, n’a plus rien à faire.",
-      "Touche un insecte et il s’écarte en volant. Sur les petites plantes, la coccinelle reste au bord du pot.",
-      "L’inventaire est une seule liste qui défile, avec recherche, sections et dessins plus grands.",
-      "L’outil que tu tiens s’affiche toujours devant les panneaux.",
-      "Il y a un panier dans les achats : ajoute des plantes, des graines et des meubles, puis paie tout d’un coup.",
-      "Des touches pour placer les meubles (R pivote, F retourne, C change la couleur) et pour soigner les plantes. Appuie sur ? pour toutes les voir.",
-      "Six ensembles de curseurs dessinés pour le jeu. Dans Réglages, Curseur, choisis un ensemble entier ou mélange-les à ton goût.",
-      "La barre latérale se cache et apparaît quand tu passes le curseur sur la languette du bord. Dans les réglages d’affichage, tu peux la garder fixe.",
-      "Les arbres en fleurs ont de la lumière et de l’ombre, et l’allée du parc mène bien à la porte."
+      "Des nouveautés en images: Chaque version dit l’essentiel et où le trouver. Elles sont toutes ici, plus bas, depuis la première.",
+      "Le panier, dans ta langue: Il est maintenant traduit dans les sept langues."
     ],
     "de": [
-      "Komplettaufträge: Nachbarn wünschen sich Blumen, Topfpflanzen und Handgemachtes auf einmal, mit Fristen von einer Woche bis zu mehreren Monaten.",
-      "Jeder Teil eines Komplettauftrags lässt sich nach und nach zurücklegen und kommt zurück in die Vorratskammer, wenn du ihn doch nicht lieferst.",
-      "Eine kleine Melodie erklingt, wenn bei einer Pflanze oder im ganzen Raum nichts mehr zu tun ist.",
-      "Tippe ein Insekt an, und es fliegt zur Seite. Bei kleinen Pflanzen bleibt der Marienkäfer am Topfrand.",
-      "Das Inventar ist jetzt eine einzige Liste zum Scrollen, mit Suche, Abschnitten und größeren Bildern.",
-      "Das Werkzeug in deiner Hand ist immer vor den Fenstern zu sehen.",
-      "Unter „Kaufen“ gibt es einen Einkaufswagen: Leg Pflanzen, Samen und Möbel hinein und bezahl alles auf einmal.",
-      "Tasten zum Aufstellen von Möbeln (R dreht, F spiegelt, C wechselt die Farbe) und zum Pflegen der Pflanzen. Drück ?, um alle zu sehen.",
-      "Sechs Sets von Mauszeigern, eigens für das Spiel gezeichnet. In den Einstellungen unter „Mauszeiger“ wählst du ein ganzes Set oder mischst nach Lust und Laune.",
-      "Die Seitenleiste blendet sich aus und erscheint, wenn du mit dem Mauszeiger über die Lasche am Rand fährst. In den Einstellungen unter „Ansicht“ kannst du sie fest anzeigen.",
-      "Blühende Bäume haben Licht und Schatten, und der Parkweg führt nun richtig zur Tür."
+      "Neuigkeiten mit Bildern: Jede Version zeigt das Wichtigste und wo du es findest. Hier unten stehen alle, seit der ersten.",
+      "Der Einkaufswagen in deiner Sprache: Er ist jetzt in allen sieben Sprachen übersetzt."
     ],
     "ru": [
-      "Большие заказы: соседи просят сразу цветы, растения в горшках и поделки, со сроками от недели до нескольких месяцев.",
-      "Каждую часть большого заказа можно откладывать по мере готовности. Если ты его не сдашь, всё вернётся в кладовую.",
-      "Когда у растения или во всей комнате больше нечего делать, звучит мелодия.",
-      "Коснись насекомого, и оно отлетит в сторону. На маленьких растениях божья коровка сидит на краю горшка.",
-      "Инвентарь стал единым списком с прокруткой, поиском, разделами и более крупными рисунками.",
-      "Инструмент в руке всегда виден поверх панелей.",
-      "В покупках появилась корзина: складывай растения, семена и мебель и плати за всё сразу.",
-      "Клавиши для расстановки мебели (R поворачивает, F отражает, C меняет цвет) и для ухода за растениями. Нажми ?, чтобы увидеть все.",
-      "Шесть наборов курсоров, нарисованных для игры. В настройках, в разделе «Курсор», выбери целый набор или смешай по вкусу.",
-      "Боковая панель прячется и выезжает, если навести курсор на язычок у края. В настройках вида её можно закрепить.",
-      "У цветущих деревьев появились свет и тень, а дорожка в парке ведёт прямо к двери."
+      "Новости с картинками: Каждая версия рассказывает о главном и где это найти. Ниже собраны все, начиная с первой.",
+      "Корзина на твоём языке: Теперь она переведена на все семь языков."
     ]
   },
   "pagina": "https://jorc0.itch.io/vergel"
