@@ -1,104 +1,27 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "fecha": "2026-12-31",
   "notas": {
     "es": [
-      "Doce oficios, doce lugares: Tienen su propia pantalla. Cada vecino te trae una mesa, te enseña y te hace el primer encargo.",
-      "Subir de nivel tiene premio: Elige uno de tres regalos y mira en el camino lo que está por venir. Si ya jugabas, te espera uno de bienvenida.",
-      "Mejoras con mejor pinta: El tejado, la bóveda y la palmera, dibujados de nuevo.",
-      "Encargar plantas: Al encargar plantas, los filtros caben en dos filas.",
-      "El secadero llega con tu primer ramo; los demás oficios, al subir de nivel.",
-      "En cada sitio cambia la luz con la hora y el tiempo.",
-      "Los oficios que te faltan esperan bajo una sábana y dicen quién los traerá.",
-      "Con cada nivel, un vecino viene a felicitarte.",
-      "El regalo no caduca: elígelo cuando quieras.",
-      "En el taller solo salen flores que se pueden cortar.",
-      "En el móvil, el carrito ya no queda tapado en Comprar.",
-      "Los créditos cuentan quién ha hecho el juego."
+      "Los huecos libres se abren siempre, también con semillas de un cruce guardadas. Antes, al vender una planta, el invernadero podía quedarse sin abrir."
     ],
     "ca": [
-      "Dotze oficis, dotze llocs: Tenen pantalla pròpia. Cada veí et porta una taula, te n’ensenya i et fa el primer encàrrec.",
-      "Pujar de nivell té premi: Tria un regal de tres i mira al camí què hi ha per venir. Si ja jugaves, te n’espera un de benvinguda.",
-      "Millores que fan més goig: La teulada, la volta i la palmera, dibuixades de nou.",
-      "Encarregar plantes: Quan encarregues plantes, els filtres caben en dues files.",
-      "L’assecador arriba amb el teu primer ram; la resta d’oficis, en pujar de nivell.",
-      "A cada lloc canvia la llum amb l’hora i el temps.",
-      "Els oficis que et falten esperen sota un llençol i diuen qui els portarà.",
-      "Amb cada nivell, un veí ve a felicitar-te.",
-      "El regal no caduca: tria’l quan vulguis.",
-      "Al taller només surten flors que es poden tallar.",
-      "Al mòbil, el carretó ja no queda tapat a Comprar.",
-      "Els crèdits expliquen qui ha fet el joc."
+      "Els buits lliures s’obren sempre, també amb llavors d’un encreuament desades. Abans, en vendre una planta, l’hivernacle podia quedar-se sense obrir."
     ],
     "en": [
-      "Twelve crafts, twelve places: They have their own screen. Each neighbour brings you a bench, shows you how and gives you your first commission.",
-      "Levelling up has its rewards: Choose one of three gifts and follow the path to see what’s ahead. If you were already playing, there’s a welcome gift waiting.",
-      "Upgrades, looking smarter: The roof, the vault and the palm tree, drawn afresh.",
-      "Order plants: When you order plants, the filters fit on two rows.",
-      "The drying rack comes with your first bouquet, and the other crafts as you level up.",
-      "In each place the light changes with the hour and the weather.",
-      "Crafts you don’t have yet wait under a sheet and say who’ll bring them.",
-      "With every level, a neighbour comes to congratulate you.",
-      "The gift never expires: choose it whenever you like.",
-      "The workshop only offers flowers you can cut.",
-      "On mobile, the cart is no longer hidden in Buy.",
-      "The credits tell you who made the game."
+      "Empty spots now always open, even with seeds from a cross in store. Before, selling a plant could leave the greenhouse unable to open."
     ],
     "pt-BR": [
-      "Doze ofícios, doze lugares: Eles têm uma tela só deles. Cada vizinho traz uma bancada, ensina você a usar e faz a primeira encomenda.",
-      "Subir de nível dá prêmio: Escolha um de três presentes e veja no caminho o que vem por aí. Se você já jogava, há um de boas-vindas à sua espera.",
-      "Melhorias de cara nova: O telhado, a abóbada e a palmeira foram redesenhados.",
-      "Encomendar plantas: Ao encomendar plantas, os filtros cabem em duas linhas.",
-      "O secadouro chega com seu primeiro buquê; os outros ofícios, ao subir de nível.",
-      "Em cada lugar, a luz muda com a hora e o tempo.",
-      "Os ofícios que faltam esperam debaixo de um lençol e dizem quem vai trazê-los.",
-      "A cada nível, um vizinho vem dar os parabéns.",
-      "O presente não vence: escolha quando quiser.",
-      "No ateliê só aparecem flores que dá para cortar.",
-      "No celular, o carrinho não fica mais coberto em Comprar.",
-      "Os créditos contam quem fez o jogo."
+      "Os espaços livres agora sempre abrem, mesmo com sementes de um cruzamento guardadas. Antes, ao vender uma planta, a estufa podia não abrir."
     ],
     "fr": [
-      "Douze métiers, douze lieux: L’artisanat a son propre écran. Pour chaque métier, quelqu’un du quartier t’apporte un établi, te montre comment faire et te passe la première commande.",
-      "Monter de niveau, ça se récompense: Choisis un cadeau sur trois et regarde sur le chemin ce qui t’attend. Si tu jouais déjà, il y en a un de bienvenue pour toi.",
-      "Des améliorations plus belles: Le toit, la verrière et le palmier, entièrement redessinés.",
-      "Commander des plantes: Quand tu commandes des plantes, les filtres tiennent sur deux lignes.",
-      "Le séchoir arrive avec ton premier bouquet, les autres métiers en montant de niveau.",
-      "Dans chaque lieu, la lumière change avec l’heure et le temps.",
-      "Les métiers qui te manquent attendent sous un drap et disent qui les apportera.",
-      "À chaque niveau, quelqu’un du quartier vient te féliciter.",
-      "Le cadeau n’expire pas : choisis-le quand tu veux.",
-      "À l’atelier, on ne voit plus que les fleurs qui se coupent.",
-      "Sur mobile, le panier n’est plus caché dans Acheter.",
-      "Les crédits disent qui a fait le jeu."
+      "Les emplacements libres s’ouvrent toujours, même avec des graines issues d’un croisement en réserve. Avant, après la vente d’une plante, la serre pouvait ne plus s’ouvrir."
     ],
     "de": [
-      "Zwölf Handwerke, zwölf Orte: Sie haben eine eigene Ansicht. Zu jedem bringt dir jemand aus dem Viertel die Werkbank, zeigt dir, wie’s geht, und gibt dir den ersten Auftrag.",
-      "Jede neue Stufe lohnt sich: Wähl eins von drei Geschenken und sieh auf dem Weg, was noch kommt. Wenn du schon länger spielst, wartet eins zur Begrüßung.",
-      "Ausbau, der mehr hermacht: Dach, Gewölbe und Palme, neu gezeichnet.",
-      "Pflanzen bestellen: Beim Bestellen von Pflanzen passen die Filter in zwei Zeilen.",
-      "Das Trockengestell kommt mit deinem ersten Strauß, die anderen Handwerke mit neuen Stufen.",
-      "An jedem Ort ändert sich das Licht mit Uhrzeit und Wetter.",
-      "Handwerke, die dir fehlen, warten unter einem Laken und verraten, wer sie bringt.",
-      "Bei jeder neuen Stufe gratuliert dir jemand aus dem Viertel.",
-      "Das Geschenk verfällt nicht: Wähl es, wann du willst.",
-      "In der Werkstatt erscheinen nur Blumen, die sich schneiden lassen.",
-      "Auf dem Handy ist der Einkaufswagen unter „Kaufen“ nicht mehr verdeckt.",
-      "Unter Mitwirkende steht, wer das Spiel gemacht hat."
+      "Freie Plätze öffnen sich jetzt immer, auch mit Samen aus einer Kreuzung im Vorrat. Bisher konnte es passieren, dass sich das Gewächshaus nach dem Verkauf einer Pflanze nicht öffnete."
     ],
     "ru": [
-      "Двенадцать ремёсел, двенадцать мест: У них теперь свой экран. Каждый сосед приносит всё нужное, учит тебя и делает первый заказ.",
-      "За новый уровень — награда: Выбери один из трёх подарков и посмотри на пути, что ждёт впереди. Если лавка у тебя уже есть, получишь ещё и приветственный.",
-      "Улучшения похорошели: Крыша, свод и пальма нарисованы заново.",
-      "Заказать растения: При заказе растений фильтры умещаются в два ряда.",
-      "Сушилка появится после первого букета, остальные ремёсла — с новыми уровнями.",
-      "В каждом месте свет меняется с часом и погодой.",
-      "Ремёсла, которых ещё нет, ждут под простынёй, и видно, кто их принесёт.",
-      "С каждым новым уровнем тебя поздравляет кто-то из соседей.",
-      "Подарок не пропадёт: выбирай, когда захочешь.",
-      "В мастерской видны только цветы, которые годятся на срез.",
-      "На телефоне корзину в разделе «Купить» больше ничто не закрывает.",
-      "В разделе «Авторы» рассказано, кто сделал игру."
+      "Свободные места теперь открываются всегда, даже если у вас есть семена от скрещивания. Раньше после продажи растения теплица могла не открыться."
     ]
   },
   "pagina": "https://jorc0.itch.io/vergel"
