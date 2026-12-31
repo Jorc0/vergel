@@ -1,27 +1,69 @@
 {
-  "version": "0.1.6",
+  "version": "0.5.0",
   "fecha": "2026-12-31",
   "notas": {
     "es": [
-      "Los huecos libres se abren siempre, también con semillas de un cruce guardadas. Antes, al vender una planta, el invernadero podía quedarse sin abrir."
+      "Todo en el delantal: Herramientas, pedidos, reloj y monedas, en sus bolsillos y siempre en el mismo sitio. La escena queda libre.",
+      "Dales la forma que quieras: Corta por donde quieras, guía las ramas, pon tutores e injerta. La planta rebrota y se acuerda de todo.",
+      "Cruza plantas distintas: De dos especies cualesquiera nace una planta que no existía. El nombre se lo pones tú, y su árbol de familia guarda de dónde viene.",
+      "Haz un bonsái: Pasa un árbol a una bandeja, dale forma con alambre y tijeras y mira cómo envejece contigo.",
+      "Un huerto al aire libre: Labra bancales, siembra a mano y recoge la cosecha. En el prado, un árbol crece más alto que la pantalla.",
+      "Veintitrés plantas perdidas: Unas casi desaparecieron, otras solo quedan en la piedra. Llegan por el buzón, sin monedas ni sorteos, y cada una trae su historia.",
+      "Las noches son tuyas: A las 10 suena la campanilla y el reloj te espera. Duerme, o quédate hasta las 3 y abre más tarde."
     ],
     "ca": [
-      "Els buits lliures s’obren sempre, també amb llavors d’un encreuament desades. Abans, en vendre una planta, l’hivernacle podia quedar-se sense obrir."
+      "Tot al davantal: Eines, comandes, rellotge i monedes, a les seves butxaques i sempre al mateix lloc. L'escena queda lliure.",
+      "Dona’ls la forma que vulguis: Talla per on vulguis, guia les branques, posa-hi tutors i empelta. La planta rebrota i ho recorda tot.",
+      "Creua plantes diferents: De dues espècies qualssevol neix una planta que no existia. El nom l’hi poses tu, i el seu arbre de família guarda d’on ve.",
+      "Fes un bonsai: Passa un arbre a una safata, dona-li forma amb filferro i tisores i mira com envelleix amb tu.",
+      "Un hort a l’aire lliure: Llaura bancals, sembra a mà i recull la collita. Al prat, un arbre creix més alt que la pantalla.",
+      "Vint-i-tres plantes perdudes: Unes gairebé van desaparèixer, d’altres només queden a la pedra. Arriben per la bústia, sense monedes ni sortejos, i cadascuna porta la seva història.",
+      "Les nits són teves: A les 10 de la nit sona la campaneta i el rellotge t’espera. Dorm, o queda’t fins a les 3 i obre més tard."
     ],
     "en": [
-      "Empty spots now always open, even with seeds from a cross in store. Before, selling a plant could leave the greenhouse unable to open."
+      "It's all in the apron: Tools, orders, clock and coins, each in its pocket and always in the same place. The scene stays clear.",
+      "Give them any shape you like: Cut wherever you like, train the branches, add supports and graft. The plant sprouts again and remembers it all.",
+      "Cross different plants: Any two species can give you a plant that never existed before. You name it, and its family tree keeps track of where it came from.",
+      "Make a bonsai: Move a tree to a tray, shape it with wire and scissors and watch it grow old with you.",
+      "An outdoor garden plot: Dig beds, sow by hand and bring in the harvest. In the meadow, a tree grows taller than the screen.",
+      "Twenty-three lost plants: Some almost vanished, others survive only in stone. They come in the post, with no coins and no luck involved, and each brings its story.",
+      "The nights are yours: At 10 the bell rings and the clock waits for you. Sleep, or stay up till 3 and open later."
     ],
     "pt-BR": [
-      "Os espaços livres agora sempre abrem, mesmo com sementes de um cruzamento guardadas. Antes, ao vender uma planta, a estufa podia não abrir."
+      "Tudo no avental: Ferramentas, pedidos, relógio e moedas, cada um no seu bolso e sempre no mesmo lugar. A cena fica livre.",
+      "Dê a elas a forma que quiser: Corte onde quiser, guie os galhos, ponha tutores e enxerte. A planta rebrota e se lembra de tudo.",
+      "Cruze plantas diferentes: De duas espécies quaisquer nasce uma planta que não existia. Quem dá o nome é você, e a árvore da família guarda de onde ela vem.",
+      "Faça um bonsai: Passe uma árvore para uma bandeja, dê forma a ela com arame e tesoura e veja como envelhece com você.",
+      "Uma horta ao ar livre: Prepare canteiros, semeie à mão e colha. No prado, uma árvore cresce mais alta que a tela.",
+      "Vinte e três plantas perdidas: Umas quase sumiram, outras só restam na pedra. Chegam pelo correio, sem moedas nem sorteios, e cada uma traz a sua história.",
+      "As noites são suas: Às 10 da noite toca a sineta e o relógio espera você. Durma, ou fique até as 3 e abra mais tarde."
     ],
     "fr": [
-      "Les emplacements libres s’ouvrent toujours, même avec des graines issues d’un croisement en réserve. Avant, après la vente d’une plante, la serre pouvait ne plus s’ouvrir."
+      "Tout dans le tablier: Outils, commandes, montre et pièces, chacun dans sa poche et toujours au même endroit. La scène reste dégagée.",
+      "Donne-leur la forme que tu veux: Coupe où tu veux, guide les branches, pose des tuteurs et greffe. La plante repart et se souvient de tout.",
+      "Croise des plantes différentes: De deux espèces au choix naît une plante qui n’existait pas. C’est toi qui la nommes, et son arbre généalogique garde la trace de ses origines.",
+      "Crée un bonsaï: Installe un arbre dans une coupe, donne-lui une forme avec du fil et des ciseaux et vois-le vieillir avec toi.",
+      "Un potager en plein air: Bêche des planches, sème à la main et récolte. Dans le pré, un arbre pousse plus haut que l’écran.",
+      "Vingt-trois plantes perdues: Certaines ont failli disparaître, d’autres ne subsistent que dans la pierre. Elles arrivent par courrier, sans pièces ni tirage au sort, chacune avec son histoire.",
+      "Les nuits sont à toi: À 22 h, la clochette sonne et l’horloge t’attend. Dors, ou reste jusqu’à 3 h et ouvre plus tard."
     ],
     "de": [
-      "Freie Plätze öffnen sich jetzt immer, auch mit Samen aus einer Kreuzung im Vorrat. Bisher konnte es passieren, dass sich das Gewächshaus nach dem Verkauf einer Pflanze nicht öffnete."
+      "Alles in der Schürze: Werkzeug, Aufträge, Uhr und Münzen, jedes in seiner Tasche und immer am selben Platz. Die Szene bleibt frei.",
+      "Gib ihnen die Form, die du willst: Schneide, wo du willst, leite Zweige, setz Stützen und veredle. Die Pflanze treibt neu aus und merkt sich alles.",
+      "Kreuze verschiedene Pflanzen: Aus zwei beliebigen Arten entsteht eine Pflanze, die es noch nie gab. Den Namen gibst du ihr, und ihr Stammbaum zeigt, woher sie kommt.",
+      "Zieh dir einen Bonsai: Setz einen Baum in eine Schale, forme ihn mit Draht und Schere und sieh zu, wie er mit dir alt wird.",
+      "Ein Garten unter freiem Himmel: Grab Beete um, säe von Hand und ernte. Auf der Wiese wächst ein Baum höher als der Bildschirm.",
+      "Dreiundzwanzig verlorene Pflanzen: Manche wären fast verschwunden, andere gibt es nur noch im Stein. Sie kommen mit der Post, ohne Münzen und ohne Glücksspiel, und jede bringt ihre Geschichte mit.",
+      "Die Nächte gehören dir: Um 22 Uhr läutet das Glöckchen, und die Uhr wartet auf dich. Schlaf, oder bleib bis 3 und öffne später."
     ],
     "ru": [
-      "Свободные места теперь открываются всегда, даже если у вас есть семена от скрещивания. Раньше после продажи растения теплица могла не открыться."
+      "Всё в фартуке: Инструменты, заказы, часы и монеты — каждый в своём кармане и всегда на одном месте. Сцена остаётся свободной.",
+      "Придай им любую форму: Режь где угодно, направляй ветки, ставь опоры и прививай. Растение даёт новые побеги и всё помнит.",
+      "Скрещивай разные растения: От любых двух видов рождается растение, которого раньше не было. Имя ему даёшь ты, а семейное древо хранит его происхождение.",
+      "Вырасти бонсай: Пересади дерево в плошку, придай ему форму проволокой и ножницами и смотри, как оно стареет вместе с тобой.",
+      "Огород под открытым небом: Вскопай грядки, посей семена и собери урожай. На лугу дерево вырастает выше экрана.",
+      "Двадцать три утраченных растения: Одни едва не исчезли, другие остались только в камне. Они приходят по почте, без монет и розыгрышей, и у каждого своя история.",
+      "Ночи — твои: В 22:00 звенит колокольчик, и часы ждут тебя. Ложись спать или посиди до 3 и откройся позже."
     ]
   },
   "pagina": "https://jorc0.itch.io/vergel"
